@@ -70,7 +70,7 @@ Create a `.env.local` file in the root directory:
 
 ```env
 # Required
-OPENAI_API_KEY=sk-proj-YOUR-OPENAI-KEY
+OPENAI_API_KEY=your-openai-api-key
 SERP_API_KEY=YOUR-SERP-API-KEY
 
 # Optional
